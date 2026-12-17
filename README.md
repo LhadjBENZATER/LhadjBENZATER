@@ -1,12 +1,12 @@
 # Hadj Abdelkader Benzater
 
-Telecommunications researcher and PhD candidate at **École Militaire Polytechnique (EMP), Algiers**.
+PhD, Lecturer & Research Team Leader at **École Militaire Polytechnique (EMP), Algiers**.
 
 I study cooperative compressed spectrum sensing, joint sparse recovery and
 sub-Nyquist acquisition, connecting algorithms with SDR and RF receiver design.
 My research tools include MATLAB, Python, GNU Radio and USRP platforms.
 
-[Research website](https://lhadjbenzater.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EIegGugAAAAJ) · [ORCID](https://orcid.org/0009-0006-2533-0315) · [Web of Science](https://www.webofscience.com/wos/author/record/KBB-2975-2024)
+[Research website](https://lhadjbenzater.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EIegGugAAAAJ) · [ORCID](https://orcid.org/0009-0006-2533-0315) · [Web of Science](https://www.webofscience.com/wos/author/record/KBB-2975-2024) · [ResearchGate](https://www.researchgate.net/profile/Hadj-Benzater) · [LinkedIn](https://www.linkedin.com/in/hadj-abdelkader-benzater-070869179/)
 
 ## Start with a runnable example
 
