@@ -6,7 +6,7 @@ I study cooperative compressed spectrum sensing, joint sparse recovery and
 sub-Nyquist acquisition, connecting algorithms with SDR and RF receiver design.
 My research tools include MATLAB, Python, GNU Radio and USRP platforms.
 
-[Research website](https://lhadjbenzater.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EIegGugAAAAJ) · [ORCID](https://orcid.org/0009-0006-2533-0315) · [Web of Science](https://www.webofscience.com/wos/author/record/KBB-2975-2024) · [ResearchGate](https://www.researchgate.net/profile/Hadj-Benzater) · [LinkedIn](https://www.linkedin.com/in/hadj-abdelkader-benzater-070869179/)
+[Research website](https://lhadjbenzater.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EIegGugAAAAJ) · [ORCID](https://orcid.org/0009-0006-2533-0315) · [Web of Science](https://www.webofscience.com/wos/author/record/KBB-2975-2024) · [ResearchGate](https://www.researchgate.net/profile/Hadj-Benzater) · [LinkedIn](https://www.linkedin.com/in/hadj-abdelkader-benzater/)
 
 ## Start with a runnable example
 
@@ -39,8 +39,8 @@ and example generation run automatically in MATLAB R2024a on GitHub Actions.
 
 ## Publications and collaboration
 
-Browse [publications and their code links](https://lhadjbenzater.github.io/#publications)
-or [all five research packages](https://lhadjbenzater.github.io/#code).
+Browse [my publication archive](https://lhadjbenzater.github.io/papers/)
+or [all five MATLAB examples](#start-with-a-runnable-example).
 For research collaboration, reproducibility questions or R&D opportunities,
 use the [contact information on my website](https://lhadjbenzater.github.io/#contact).
 For a code issue, include your MATLAB release, command and full error in the
