@@ -37,6 +37,11 @@ and example generation run automatically in MATLAB R2024a on GitHub Actions.
 - Greedy sparse recovery and multiple-measurement-vector models.
 - Practical compressed acquisition, SDR validation and RF gain–noise trade-offs.
 
+## Awards
+
+**Best Paper Award — Computer Networks Track**  
+Co-recipient at the International Symposium on iNnovative Informatics of Biskra (ISNIB 2026), December 2026.
+
 ## Publications and collaboration
 
 Browse [my publication archive](https://lhadjbenzater.github.io/papers/)
