@@ -8,6 +8,21 @@ My research tools include MATLAB, Python, GNU Radio and USRP platforms.
 
 [Research website](https://lhadjbenzater.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=EIegGugAAAAJ) · [ORCID](https://orcid.org/0009-0006-2533-0315) · [Web of Science](https://www.webofscience.com/wos/author/record/KBB-2975-2024) · [ResearchGate](https://www.researchgate.net/profile/Hadj-Benzater) · [LinkedIn](https://www.linkedin.com/in/hadj-abdelkader-benzater/)
 
+## [Telecommunications Lab](https://lhadjbenzater.github.io/lab.html)
+
+Try these experiments in your browser. Each uses simulated signals or an analytical model.
+
+| Question | Explore |
+| --- | --- |
+| How many measurements are enough to recover a sparse spectrum? | [Compressed Sensing Playground](https://lhadjbenzater.github.io/playground.html) · [MRMP Simulator](https://lhadjbenzater.github.io/mrmp.html) |
+| When does combining receivers help, and when do their signals cancel? | [VDS Demonstrator](https://lhadjbenzater.github.io/vds.html) · [Receiver Phase Study](https://lhadjbenzater.github.io/ccss.html) |
+| How do gain and noise figure affect detection? | [LNA Design Tool](https://lhadjbenzater.github.io/lna.html) · [RF Front-End & Sensing Explorer](https://lhadjbenzater.github.io/rf-sensing.html) |
+
+### Reproduce a cooperative sensing experiment
+
+- **Software** · [CCSS-Toolbox v0.1.0](https://github.com/LhadjBENZATER/CCSS-Toolbox/releases/tag/v0.1.0) for MATLAB · [File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/185686-ccss-toolbox-cooperative-compressive-spectrum-sensing) · [Cite the software](https://doi.org/10.5281/zenodo.25845846)
+- **Synthetic dataset** · [CCSS-Benchmark Explorer](https://lhadjbenzater.github.io/benchmark.html) · [Download and cite the pilot dataset](https://doi.org/10.5281/zenodo.25846617)
+
 ## Start with a runnable example
 
 Download a repository release, open its directory in MATLAB, and run the command
